@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.typelaps/projects",
+  "title": "TypeLaps",
+  "description": "Find real project stacks, compare architecture maps and check setup guides with source links.",
+  "version": "1.1.0",
+  "websiteUrl": "https://typelaps.com/connect/",
+  "icons": [
+    {
+      "src": "https://typelaps.com/favicon-96.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "96x96"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://typelaps.com/mcp"
+    }
+  ]
+}
