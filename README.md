@@ -1,5 +1,7 @@
 # TypeLaps · Projects, tools and architecture
 
+[![TypeLaps MCP live status and score on MCPTRY](https://mcptry.com/badge/com.typelaps/projects)](https://mcptry.com/servers/com.typelaps/projects)
+
 [Visit TypeLaps](https://typelaps.com/) · [Browse projects](https://typelaps.com/projects/) · [Find tools](https://typelaps.com/tools/) · [Open Stack Architect](https://typelaps.com/architect/) · [Connect MCP](https://typelaps.com/connect/)
 
 TypeLaps helps students and developers explore real projects, see which tools they use, and sketch an architecture for their own build. Browse on the web or ask your coding assistant through the hosted Model Context Protocol (MCP) server.
