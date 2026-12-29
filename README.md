@@ -4,7 +4,9 @@
 
 [Visit TypeLaps](https://typelaps.com/) · [Browse projects](https://typelaps.com/projects/) · [Find tools](https://typelaps.com/tools/) · [Open Stack Architect](https://typelaps.com/architect/) · [Connect MCP](https://typelaps.com/connect/)
 
-TypeLaps helps students and developers explore real projects, see which tools they use, and sketch an architecture for their own build. Browse on the web or ask your coding assistant through the hosted Model Context Protocol (MCP) server.
+[TypeLaps](https://typelaps.com/) is a developer platform for exploring open-source projects, comparing tools and designing software architecture. Students and developers can inspect project dependencies, adapt a component map in Stack Architect and export a Mermaid diagram. Browse on the web or ask your coding assistant through the hosted Model Context Protocol (MCP) server.
+
+Find TypeLaps MCP on [Glama](https://glama.ai/mcp/connectors/com.typelaps/projects) and [MCPTRY](https://mcptry.com/servers/com.typelaps/projects). Its official MCP Registry name is `com.typelaps/projects`.
 
 ## Try it
 
