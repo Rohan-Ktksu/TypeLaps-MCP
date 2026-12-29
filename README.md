@@ -47,6 +47,6 @@ Use public project descriptions in queries. Keep credentials and private code ou
 
 ## About
 
-Built and maintained by [Rohan Sai](https://github.com/Rohan-Ktksu). This repository contains the public guide and connection metadata. TypeLaps runs as a hosted service.
+This repository contains the public guide and connection metadata. TypeLaps runs as a hosted service.
 
 [About TypeLaps](https://typelaps.com/about/) · [Developer deals](https://typelaps.com/deals/) · [Send feedback](https://typelaps.com/feedback/)
