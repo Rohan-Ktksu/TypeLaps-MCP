@@ -2,6 +2,8 @@
 
 [![TypeLaps MCP live status and score on MCPTRY](https://mcptry.com/badge/com.typelaps/projects)](https://mcptry.com/servers/com.typelaps/projects)
 
+MCPTRY recorded **97/100** overall and **100/100** on its security check on January 2, 2027. [View the latest breakdown](https://mcptry.com/servers/com.typelaps/projects).
+
 [Visit TypeLaps](https://typelaps.com/) · [Browse projects](https://typelaps.com/projects/) · [Find tools](https://typelaps.com/tools/) · [Open Stack Architect](https://typelaps.com/architect/) · [Connect MCP](https://typelaps.com/connect/)
 
 [TypeLaps](https://typelaps.com/) is a developer platform for exploring open-source projects, comparing tools and designing software architecture. Students and developers can inspect project dependencies, adapt a component map in Stack Architect and export a Mermaid diagram. Browse on the web or ask your coding assistant through the hosted Model Context Protocol (MCP) server.
